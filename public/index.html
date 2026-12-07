@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080e1c">
+  <meta name="description" content="星酥网络客户端下载中心，提供 Windows、Android、macOS 客户端下载。">
+  <title>星酥网络 - 客户端下载中心</title>
+
+  <link rel="icon" href="/logo.webp" type="image/webp">
+  <link rel="apple-touch-icon" href="/logo.webp">
+  <link rel="stylesheet" href="/style.css">
+
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</head>
+<body>
+  <div class="background-glow"></div>
+
+  <header class="header">
+    <a class="brand" href="/">
+      <img src="/logo.webp" alt="星酥网络 Logo" class="logo">
+      <span>星酥网络</span>
+    </a>
+    <span class="header-tag">OFFICIAL DOWNLOAD</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">XINGSU NETWORK</div>
+      <h1>客户端下载中心</h1>
+      <p>选择你的设备，获取对应的客户端安装包</p>
+      <div class="hero-line"></div>
+    </section>
+
+    <section class="download-panel">
+      <div class="panel-heading">
+        <div>
+          <h2>选择设备平台</h2>
+          <p>请选择与你的设备相匹配的版本</p>
+        </div>
+        <span class="version">当前版本 3.6.45 / 1.0.0</span>
+      </div>
+
+      <div class="platform-grid">
+        <article class="platform-card">
+          <div class="platform-icon">⊞</div>
+          <h3>Windows</h3>
+          <p>适用于 Windows 电脑</p>
+          <span class="file-name">Windows x64 · EXE</span>
+          <button class="download-btn" data-platform="windows">
+            下载 Windows 版 <span>↗</span>
+          </button>
+        </article>
+
+        <article class="platform-card">
+          <div class="platform-icon android-icon">▣</div>
+          <h3>Android</h3>
+          <p>适用于安卓手机和平板</p>
+          <span class="file-name">Android ARM64 · APK</span>
+          <button class="download-btn" data-platform="android">
+            下载 Android 版 <span>↗</span>
+          </button>
+        </article>
+
+        <article class="platform-card">
+          <div class="platform-icon apple-icon">●</div>
+          <h3>macOS</h3>
+          <p>请根据 Mac 芯片类型选择</p>
+          <span class="file-name">macOS · DMG</span>
+          <button class="download-btn secondary" data-platform="mac-arm">
+            Apple Silicon（M 芯片）<span>↗</span>
+          </button>
+          <button class="download-btn secondary" data-platform="mac-intel">
+            Intel 芯片版 <span>↗</span>
+          </button>
+        </article>
+      </div>
+
+      <div class="password-box">
+        <div>
+          <span class="password-label">蓝奏云文件提取码</span>
+          <strong id="extract-code">94r7</strong>
+        </div>
+        <button id="copy-code" class="copy-btn">复制提取码</button>
+      </div>
+
+      <div class="notice">
+        <strong>温馨提示</strong>
+        <p>下载完成后，请使用页面显示的提取码获取文件。如遇到下载问题，请联系星酥网络客服。</p>
+      </div>
+    </section>
+
+    <section class="security-section">
+      <span class="security-icon">✓</span>
+      <div>
+        <strong>安全下载提示</strong>
+        <p>请认准星酥网络官方客户端下载页面，避免从不明来源下载文件。</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> 星酥网络 Xingsu Network</p>
+      <p>稳定 · 简洁 · 安心</p>
+    </footer>
+  </main>
+
+  <div class="modal" id="verify-modal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" id="close-modal" aria-label="关闭">×</button>
+      <div class="modal-mark">✓</div>
+      <h3>安全验证</h3>
+      <p>完成验证后，即可跳转至客户端下载页面。</p>
+      <div id="turnstile-container"></div>
+      <div id="verify-message" class="verify-message"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
