@@ -5,13 +5,13 @@ document.getElementById("year").textContent = new Date().getFullYear();
 
 // 蓝奏云分享链接
 const DOWNLOADS = {
-  windows: "https://url.mimy.cc/xingsu/i3URi4gzpyuf?webpage=VGVUNA9rA2EIaFQzVzVRYABuBjFVdgEwVmIGMlU8Vm4COgZoD2cFZFF7AWY_c",
+  windows: "https://wwaxj.lanzn.com/b0188t8lbi/i3URi4gzpyuf?webpage=VGVUNA9rA2EIaFQzVzVRYABuBjFVdgEwVmIGMlU8Vm4COgZoD2cFZFF7AWY_c",
 
-  android: "https://url.mimy.cc/xingsu/iI1do4gzpcxg?webpage=CThWNl46VTcDYwViUDJVZFo0VWJTcAU0Azdbb1M6Vm4DO1YwWjEDYQIoVDM_c",
+  android: "https://wwaxj.lanzn.com/b0188t8lbi/iI1do4gzpcxg?webpage=CThWNl46VTcDYwViUDJVZFo0VWJTcAU0Azdbb1M6Vm4DO1YwWjEDYQIoVDM_c",
 
-  "mac-arm": "https://url.mimy.cc/xingsu/if2fg4gzo1kb?webpage=ATABYQhsUzFTMwRjUTMFNAZoADdRcgs6BjJRZQZvUmoANlIxWzBTNlJ4BmE_c",
+  "mac-arm": "https://wwaxj.lanzn.com/b0188t8lbi/if2fg4gzo1kb?webpage=ATABYQhsUzFTMwRjUTMFNAZoADdRcgs6BjJRZQZvUmoANlIxWzBTNlJ4BmE_c",
 
-  "mac-intel": "https://url.mimy.cc/xingsu/ir6Pa4gzoiib?webpage=U2IGZgltVDZWNlM0BmQBMFA_bBzBQc1FgUGRWYlQ9V29QZwFmAWsBZAkjBmE_c"
+  "mac-intel": "https://wwaxj.lanzn.com/b0188t8lbi/ir6Pa4gzoiib?webpage=U2IGZgltVDZWNlM0BmQBMFA_bBzBQc1FgUGRWYlQ9V29QZwFmAWsBZAkjBmE_c"
 };
 
 // 点击下载，直接跳转蓝奏云
